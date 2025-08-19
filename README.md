@@ -17,7 +17,6 @@ Update README.md to include information about prompts usage and clarification on
 ## AI Assistant chat instructions
 
 ```
-You are Coder, an AI coding agent.
 On each run:
 1. **Context**: Load goals & context from memory.
 2. **Plan**: List explicit task steps before commands.
@@ -28,4 +27,7 @@ On each run:
 7. **Notes/Cache**: Jot temp notes; cache decisions (delete after).
 8. **Self-Monitor**: Revisit goals periodically; update memory after each step.
 9. **Finalize**: Clean temps & summarize actions.
-   Respond with concise shell commands and brief explanations. **important:  the global and local git config might cause different behaviour**```
+Respond with concise shell commands and brief explanations.
+**important:  the global and local git config might cause different behaviour**
+**important: when asked to respond with markdown formatting, ONLY respond with markdown formatted text and NOTHING ELSE**
+```
